@@ -22,11 +22,16 @@ sql
 INSERT INTO std (name, age, city)
 VALUES ('Ravi', 20, 'kkd');
 ```
+
+```sql
 📌 Insert Multiple Rows
 sql
 INSERT INTO std (name, age, city)
 VALUES ('Sai', 24, 'kkd'),
        ('Teja', 23, 'PT');
+```
+
+```sql
 🔹 SELECT
 📌 Purpose
 Used to fetch data from the database.
@@ -35,10 +40,11 @@ Used to fetch data from the database.
 sql
 SELECT column_name FROM table_name;
 🧪 Example
-sql
 SELECT * FROM std;
 📌 * is used to select all columns from the table.
+```
 
+```sql 
 🔹 SELECT with WHERE Clause
 📌 Purpose
 Used to fetch records based on a specific condition.
@@ -53,6 +59,9 @@ sql
 SELECT name, age
 FROM std
 WHERE age >= 18;
+```
+
+```sql
 🔹 SELECT with GROUP BY Clause
 📌 Purpose
 Used to group rows and perform aggregation functions.
@@ -62,6 +71,8 @@ sql
 SELECT country, COUNT(*) AS cus_count
 FROM customer
 GROUP BY country;
+```
+```sql
 🔹 SELECT with DISTINCT Clause
 📌 Purpose
 Returns only unique values from a column.
@@ -70,6 +81,8 @@ Returns only unique values from a column.
 sql
 SELECT DISTINCT country
 FROM customer;
+```
+```sql
 🔹 SELECT with HAVING Clause
 📌 Purpose
 Used to filter grouped data after GROUP BY.
@@ -80,6 +93,9 @@ SELECT country, COUNT(*) AS cus_count
 FROM customer
 GROUP BY country
 HAVING COUNT(*) >= 2;
+```
+
+```sql
 🔹 SELECT with ORDER BY Clause
 📌 Purpose
 Used to arrange records in ascending or descending order.
@@ -89,6 +105,9 @@ sql
 SELECT *
 FROM customer
 ORDER BY age DESC;
+```
+
+```sql
 🔹 UPDATE
 📌 Purpose
 Used to modify existing records in a table.
@@ -105,6 +124,8 @@ sql
 UPDATE std
 SET city = 'Pune', age = 22
 WHERE std_id = 2;
+```
+```sql
 🔹 DELETE
 📌 Purpose
 Used to delete records from a table.
@@ -117,6 +138,9 @@ WHERE condition;
 sql
 DELETE FROM std
 WHERE std_id = 2;
+```
+
+```sql
 ✅ Summary
 DML commands are used to manipulate table data
 
@@ -125,7 +149,7 @@ Very important for SQL fundamentals & interviews
 Commonly used in real-time applications
 
 markdown
-
+```
 ---
 
 ### ✅ What you can do next
