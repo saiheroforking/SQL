@@ -21,6 +21,7 @@ VALUES (value1, value2);
 sql
 INSERT INTO std (name, age, city)
 VALUES ('Ravi', 20, 'kkd');
+```
 📌 Insert Multiple Rows
 sql
 INSERT INTO std (name, age, city)
