@@ -1,0 +1,196 @@
+DDL: It is used for define the database structure
+
+	Think of DDL as:
+
+		🏗 “Architecture work” — designing the structure before storing data.
+
+Important property of DDL
+
+Most DDL commands are:
+
+- auto-committed
+
+That means:
+
+Once executed → changes are permanent.
+
+You CANNOT ROLLBACK most DDL changes (depends on DB engine).
+
+Example: 
+ 
+	- when we drop or delete the table or anything we can't rollback 
+
+
+Create: To create database objects(meaning is what we are store or manage those are the objects like we have school( Database ).In school we store the chair, table etc 
+
+when we do use the CREATE 
+
+To create: 
+	   - Database
+	   - Tables
+	   - View
+	   - Index
+	   - User's
+
+Syntax:  For Database
+			
+ 		create database database_name; 
+
+	 For Table
+	
+		create tables table_name( 
+			
+			col_name datatype contraints,
+			col_nmae datatype contraints,
+			......,
+		);
+Example: 
+	  CREATE TABLE customers (
+    		customer_id INT PRIMARY KEY,
+    		full_name VARCHAR(100) NOT NULL,
+    		email VARCHAR(120) UNIQUE,
+   		created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+	  );
+
+
+
+Alter: Modifies an existing database object.
+
+Syntax: 
+
+	ALTER TABLE table_name
+	ADD column_name datatype;
+
+	ALTER TABLE table_name
+	MODIFY column_name datatype;  
+
+	ALTER TABLE table_name
+	DROP COLUMN column_name;
+
+- Used when structure needs to change without deleting the data.
+
+Situations:
+
+- Add a new column
+
+- Change datatype
+
+- Add/remove constraints
+
+- Rename a column (varies by DBMS)
+
+Example:
+
+	ALTER TABLE std
+	ADD marks INT;
+
+
+Truncate: Deletes all rows from a table — but keeps the structure.
+
+Syntax: 
+ 
+	TRUNCATE TABLE table_name;
+Example;
+
+	TRUNCATE TABLE orders;
+
+
+Rename: Changes the name of a database object.
+
+Syntax: 
+
+	RENAME old_name TO new_name;
+
+
+Drop: Deletes database objects permanently.
+
+Syntax: 
+
+	DROP TABLE table_name;
+
+Example: 
+		
+	DROP TABLE customers;
+
+       - customers table permantly deleted
+
+       - free's space or clear the storage
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Scenario-Based Questions
+Q1: You are designing a library database. You need to create a table to store:
+
+book_id (primary key)
+
+title
+
+author
+
+price
+
+published_year (optional)
+
+👉 Which DDL command(s) will you use and why?
+
+Q2: Your manager says:
+
+“We must store the ISBN number for every book, and it cannot be NULL.”
+
+👉 What DDL change do you make?
+
+Q3: You created the wrong table name: libary_books (spelling mistake).
+
+👉 What should you do — DROP or RENAME? Why?
+
+Q4: Your log table has millions of rows.
+    You need to clear it monthly — but keep the table structure.
+
+👉 Which command is safer and faster: DELETE or TRUNCATE? Why?
+
+Q5: You accidentally created a useless table during testing and no one needs it.
+
+👉 Which command removes it completely?
+
+📝 PART 2 — Write the SQL
+Q6 — Create a table
+
+Create a table named students:
+
+student_id INT primary key
+
+first_name VARCHAR(50)
+
+last_name VARCHAR(50)
+
+email (must be unique)
+
+created_at (default current timestamp)
+
+Q7 — Alter table
+
+Add a column:
+
+dob DATE
+
+
+to the students table.
+
+Q8 — Modify column
+
+Change first_name to allow 100 characters.
+
+Q9 — Drop column
+
+Remove the dob column.
+
+Q10 — Truncate table
+
+Clear all data from students.
+
+Q11 — Rename table
+
+Rename students to student_master.
